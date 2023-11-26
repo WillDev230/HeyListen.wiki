@@ -21,9 +21,9 @@ Juan Esteban Mozo
 
 ***
 
-#FOTO BANNER 
+# FOTO BANNER 
 ![20231124_162114 (1)](https://github.com/WillDev230/HeyListen/assets/144506601/d8cf308c-10ae-4ce9-a6da-39c2158be1b5)
 
 ***
 
-#VIDEO 
+# VIDEO 
