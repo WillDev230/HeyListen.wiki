@@ -11,7 +11,7 @@ Las personas que adquieren una discapacidad visual, en su proceso de adaptación
 * Adquirir habilidades de liderazgo y resolución de problemas en trabajos grupales
 * Adquirir habilidades de comunicación inalámbrica por medio de WI-FI
 ## SOCIALES:
-* Ser capaz de reducir una brecha de desigualdad, ayudando a la población de baja discapacidad en relación con el objetivo 10 de los objetivos de desarollo 
+* Ser capaz de reducir una brecha de desigualdad, ayudando a la población de baja discapacidad en relación con el objetivo 10 de los objetivos de desarrollo 
 
 * Reflexionar acerca de la manera en la cual la electrónica puede ayudar a las personas 
  
