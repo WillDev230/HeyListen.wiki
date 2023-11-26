@@ -1,0 +1,3 @@
+Diagrama de caja negra:
+
+ 
