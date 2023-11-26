@@ -10,3 +10,6 @@ De esto se aprendió que un diagrama de caja negra es muy útil puesto que descr
 
 # Diagrama de caja negra tecnológica:
 En continuación se presenta la caja negra tecnológica que se desarrollo en base a las cajas negras mencionadas anteriormente  
+![Caja negra tecnologica](https://github.com/WillDev230/HeyListen/blob/9121f34ac7b4b408e9bcfb72ace7437ccf69d047/CajaNegra/CajaTecnologica.drawio.png)
+
+#Diagrma de Flujo relacionado a la interacción del usario
