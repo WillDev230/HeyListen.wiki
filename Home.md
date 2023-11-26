@@ -1,7 +1,5 @@
 # Bienvenidos a "Hey listen" 
 ![Logov1 (1)](https://github.com/WillDev230/HeyListen/assets/144506601/1439f41e-0be0-464c-8c81-ed8c311f6224)
-
-
 HeyListen es un proyecto el cual busca disminuir la brecha de desigualdad, especificamente en el sector de las personas con nula o baja visibilidad en un contexto laboral, para brindarles la misma capacidad de ser eficientes que tienen las demas personas. Lo lograremos brindandoles comodidades para encontrar objetos o lugares especificos en las oficinas mediante un sonido
 
 
@@ -14,6 +12,7 @@ Jose Daniel Bernal
 William David Pinzon 
 
 Juan Esteban Mozo
+
 
 ***
 
