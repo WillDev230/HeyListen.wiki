@@ -14,5 +14,5 @@ Las personas que adquieren una discapacidad visual, en su proceso de adaptación
 * Ser capaz de reducir una brecha de desigualdad, ayudando a la población de baja discapacidad
 * Reflexionar acerca de la manera en la cual la electrónica puede ayudar a las personas 
 
-# Alcance
+# ALCANCE
 El alcance que se espera con este proyecto, es bastante amplio, esto es debido a que este proyecto, puede abrir las puertas a la creación de un emprendimiento en el cual se fabrique a gran escala este tipo de aparatos que puedan ayudar a las personas con baja discapacidad. De la misma manera este proyecto puede ser primer paso a otros proyectos o prototipos que también estén enfocados a esta población, puesto que este tipo de tecnología no esta tan desarrollada en Colombia, por lo que se ve una oportunidad de innovación
