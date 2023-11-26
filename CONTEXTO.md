@@ -1,4 +1,3 @@
-CONTEXTO: 
 
 # PROBLEMATICA:
 
