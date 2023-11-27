@@ -1,0 +1,21 @@
+# Diseño 3D
+Para Hey listen, se planeo un diseño usando dos cajas, una para cada modulo, tanto el modulo emisor (el de los botones) como el receptor (el del sonido) . Asimismo estas cajas son personalizadas dependiendo de la PCB y los componentes que debe contener cada una. 
+
+## Caja del modulo emisor 
+![](https://github.com/WillDev230/HeyListen/blob/bc871ac03d7ea6e3139ef5fd111d267cdeb467b1/CajaNegra/CAJA%20ayuda%20v2.png)
+
+## Caja del modulo receptor 
+
+![](https://github.com/WillDev230/HeyListen/blob/bc871ac03d7ea6e3139ef5fd111d267cdeb467b1/CajaNegra/Caja_Client%20v3.png)
+
+A estas cajas se le hicieron algunos dientes para que se puedan pegar mejor, asimismo se muestra los planos hechos para el corte laser 
+
+## Caja con dientes
+![](https://github.com/WillDev230/HeyListen/blob/3c358c8fb8b56c3de71df15382f2affb04fb2067/CajaNegra/CAJA%20CON%20DIENTES.png) 
+
+## Planos para el corte laser 
+![](https://github.com/WillDev230/HeyListen/blob/81ddbd1d5648e5372e503633069764b955438d44/CajaNegra/corte%20laser%201.png)
+
+# Realización e implementación de esta caja: 
+
+
