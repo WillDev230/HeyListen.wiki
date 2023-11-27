@@ -17,6 +17,12 @@ A estas cajas se le hicieron algunos dientes para que se puedan pegar mejor, asi
 ![](https://github.com/WillDev230/HeyListen/blob/81ddbd1d5648e5372e503633069764b955438d44/CajaNegra/corte%20laser%201.png)
 
 # Realización e implementación de esta caja: 
-En continuación se presenta una foto del corte laser 
+En continuación se presenta el resultado final del "case". 
+
+Primero se dispone una foto del corte laser 
 ![](https://github.com/WillDev230/HeyListen/blob/b8ba600ae6127b233278876b77b11d03c7c7903b/CajaNegra/WhatsApp%20Image%202023-11-26%20at%207.18.32%20PM.jpeg)
 
+Asimismo se dispone las cajas finales después de ser armadas
+![](https://github.com/WillDev230/HeyListen/blob/a6ebeb9e5259e2f739b01996c4243e050a654a52/CajaNegra/20231122_104822.jpg)
+
+Como se ve, son ligeramente diferentes a las planteadas en el modelo 3D, esto es debido a que no se pudo hacer el logo, puesto que causaba problemas en la maquina de corte 
