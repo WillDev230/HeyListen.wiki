@@ -17,5 +17,6 @@ A estas cajas se le hicieron algunos dientes para que se puedan pegar mejor, asi
 ![](https://github.com/WillDev230/HeyListen/blob/81ddbd1d5648e5372e503633069764b955438d44/CajaNegra/corte%20laser%201.png)
 
 # Realización e implementación de esta caja: 
-
+En continuación se presenta una foto del corte laser 
+![](https://github.com/WillDev230/HeyListen/blob/b8ba600ae6127b233278876b77b11d03c7c7903b/CajaNegra/WhatsApp%20Image%202023-11-26%20at%207.18.32%20PM.jpeg)
 
