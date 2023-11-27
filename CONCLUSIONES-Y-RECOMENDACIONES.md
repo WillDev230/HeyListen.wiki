@@ -6,6 +6,8 @@ De la misma manera desde una parte de organización, se aprendió a gestionar un
 
 Desde la perspectiva de la programación, se aprendió a programar en micro Python, además de que se aprendió en hacer un canal de comunicación por medio del WI-FI.
 
+De igual manera, se desarrollaron habilidades de trabajo en grupo, habilidades de organizacion, junto a habilidades de comunicación que permitieron una integración optima del grupo 
+
 En síntesis se aprendió a integrar distintos componentes tanto de la electrónica y la programación para la creación de un proyecto funcional capaz de solucionar una problemática social relevante.
 
 
